@@ -1,0 +1,6 @@
+{
+  "name": "PharmCheck Clinical — Trợ lý Tra cứu & Cảnh báo Tương tác Thuốc",
+  "description": "Ứng dụng trợ lý dược sĩ lâm sàng hỗ trợ sinh viên Dược tra cứu, phát hiện và phân tích cơ chế tương tác thuốc dựa trên cơ sở dữ liệu dược lý NIH RxNav và US FDA OpenFDA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
